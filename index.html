@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Language Translator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1><i class="fa-solid fa-language"></i> AI Language Translator</h1>
+
+        <p class="subtitle">
+            Translate text into multiple languages instantly.
+        </p>
+
+        <div class="language-box">
+
+            <div class="select-box">
+
+                <label>From</label>
+
+                <select id="sourceLang">
+
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                    <option value="fr">French</option>
+                    <option value="de">German</option>
+                    <option value="es">Spanish</option>
+
+                </select>
+
+            </div>
+
+            <button id="swapBtn">
+
+                <i class="fa-solid fa-right-left"></i>
+
+            </button>
+
+            <div class="select-box">
+
+                <label>To</label>
+
+                <select id="targetLang">
+
+                    <option value="hi">Hindi</option>
+                    <option value="en">English</option>
+                    <option value="fr">French</option>
+                    <option value="de">German</option>
+                  
+                </select>
+
+            </div>
+
+        </div>
+        <div class="voice-container">
+    <button id="voiceBtn" title="Speak">
+        <i class="fa-solid fa-microphone"></i>
+    </button>
+</div>
+
+        <textarea
+            id="inputText"
+            placeholder="Enter text here..."></textarea>
+            <button id="voiceBtn">
+</button>
+
+        <div class="info">
+
+            <span id="count">0 Characters</span>
+
+        </div>
+
+        <button id="translateBtn">
+
+            <i class="fa-solid fa-globe"></i>
+
+            Translate
+
+        </button>
+
+        <div class="loading" id="loading">
+
+            Translating...
+
+        </div>
+
+        <textarea
+            id="outputText"
+            placeholder="Translation will appear here..."
+            readonly></textarea>
+
+        <div class="buttons">
+
+            <button id="copyBtn">
+
+                <i class="fa-solid fa-copy"></i>
+
+                Copy
+
+            </button>
+
+            <button id="clearBtn">
+
+                <i class="fa-solid fa-trash"></i>
+
+                Clear
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
